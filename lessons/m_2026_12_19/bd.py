@@ -1,5 +1,6 @@
 import bcrypt
 import sqlite3
+from bcrypt import *
 
 def register_user(username: str, password: str):
     """Регистрация пользователя"""
